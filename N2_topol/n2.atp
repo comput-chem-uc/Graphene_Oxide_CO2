@@ -1,0 +1,5 @@
+; https://doi.org/10.1039/d5cp04366b
+; name  bond_type    mass    charge   ptype          sigma      epsilon
+; sigma_n=0.3318 nm; epsilon_n=0.30265 kJ/mol
+opls_N2      7      14.0067 -0.4048 A    3.31800e-01    3.0265e-01 
+opls_N2M     0       0.0000  0.8096 A    0.00000        0.000000   

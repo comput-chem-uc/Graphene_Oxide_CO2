@@ -1,0 +1,4 @@
+[ atomtypes ]
+#include "GO-large.atp"
+#include "co2_epm2.atp"
+#include "n2.atp"

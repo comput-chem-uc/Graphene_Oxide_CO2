@@ -1,0 +1,18 @@
+[ moleculetype ]
+; name  nrexcl
+N2      2
+
+[ atoms ]
+; nr  type      resnr  resid  atom  cgnr  charge    mass
+  1   opls_N2     1     N2     N1     1   -0.4820   14.0067
+  2   opls_N2     1     N2     N2     1   -0.4820   14.0067
+  3   opls_N2M    1     N2     MN2    1    0.9640    0.0000
+
+[ constraints ]
+; Fixes the distance between N atoms
+1    2    1    0.1100 ; changed from 0.1098 due to f8.3 constraints in gro file
+
+[ virtual_sites2 ]
+; Places the virtual site M exactly in the middle of N1 and N2
+; site  ai  aj  funct  a
+  3     1   2   1      0.5
