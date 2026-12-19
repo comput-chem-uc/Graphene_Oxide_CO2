@@ -11,7 +11,7 @@ J. R. C. Santos, P. E. Abreu, and J. M. C. Marques
 
 We include the topology, the molecular dynamics parameters and the coordinates files to run MD Simulations for each system.
 
-### DIRECTORY STRUCTURE
+### DIRECTORY STRUCTURE:
 
 - `GRP/` – Graphene
 - `GO_topol/` – Graphene oxide (GO)
