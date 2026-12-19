@@ -25,22 +25,19 @@ We include the topology, the molecular dynamics parameters and the coordinates f
 
 Files in the "mdp_files" directory:
 
-- "minim.mdp"     - example of input parameter file to run the energy minimization
-
-- "nvt.mdp"       - example of input parameter file to run the temperature equilibration (NVT) at 300 K
-
-- "md.mdp"        - example of input parameter file to run the main MD trajectory at 300 K
+- `minim.mdp`     - example of input parameter file to run the energy minimization
+- `nvt.mdp`       - example of input parameter file to run the temperature equilibration (NVT) at 300 K
+- `md.mdp`        - example of input parameter file to run the main MD trajectory at 300 K
 
 
 
 Files in the remaining directories:
 
-"*.itp" – Molecular topology and force field parameter files.
-"atomtypes.itp" – Atom type definitions and nonbonded parameters.
-"*.atp" – Atom type and atomic mass definitions.
-"*.gro" – Molecular coordinates in GROMACS format.
-"*.xyz" – Molecular coordinates in XYZ format.
-"*.data" – Molecular structure files in LAMMPS data format.
+`*.itp` – Molecular topology and force field parameter files.
+`atomtypes.itp` – Atom type definitions and nonbonded parameters.
+`*.atp` – Atom type and atomic mass definitions.
+`*.gro` – Molecular coordinates in GROMACS format.
+`*.xyz` – Molecular coordinates in XYZ format.
 <br>
 
 
