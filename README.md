@@ -14,26 +14,17 @@ We include the topology, the molecular dynamics parameters and the coordinates f
 
 Files in the "triazines-chitosan_GROMACS-files" directory for each system:
 
-"minim.mdp"     - input parameter file to run the energy minimization
+"minim.mdp"     - example of input parameter file to run the energy minimization
 
-"nvt.mdp"       - input parameter file to run the temperature equilibration (NVT)
+"nvt.mdp"       - example of input parameter file to run the temperature equilibration (NVT) at 300 K
 
-"npt.mdp"       - input parameter file to run the pressure equilibration (NPT)
-
-"md.mdp"        - input parameter file to run the main MD trajectory
-
-"TRIAZINE_GMX.itp"   - topology file for each triazine molecule including the forcefield parameters
-
-"triazine_atoms.itp" - atomtypes file of each triazine used in the simulation
+"md.mdp"        - example of input parameter file to run the main MD trajectory at 300 K
 
 "CTS*.itp"      - topology file for the chitosan models including the forcefield parameters
 
 "cts*_atoms.itp"- atomtypes file used in the simulation for the chitosan models
 
-"topol.top"     - topology file of the system
-
-"solv.gro"       - system coordinates (chitosan model + neonicotinoid + solvent) file
-
+"cts*_atoms.atp"- atomtypes file used in the simulation for the chitosan models
 
 <br>
 
