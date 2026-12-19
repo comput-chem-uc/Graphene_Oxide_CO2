@@ -33,11 +33,12 @@ Files in the "mdp_files" directory:
 
 Files in the remaining directories:
 
-`*.itp` – Molecular topology and force field parameter files.
-`atomtypes.itp` – Atom type definitions and nonbonded parameters.
-`*.atp` – Atom type and atomic mass definitions.
-`*.gro` – Molecular coordinates in GROMACS format.
-`*.xyz` – Molecular coordinates in XYZ format.
+- `*.itp` – Molecular topology and force field parameter files.
+- `atomtypes.itp` – Atom type definitions and nonbonded parameters.
+- `*.atp` – Atom type and atomic mass definitions.
+- `*.gro` – Molecular coordinates in GROMACS format.
+- `*.xyz` – Molecular coordinates in XYZ format.
+- 
 <br>
 
 
