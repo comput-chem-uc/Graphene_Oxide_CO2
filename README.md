@@ -25,11 +25,11 @@ We include the topology, the molecular dynamics parameters and the coordinates f
 
 Files in the "mdp_files" directory:
 
-"minim.mdp"     - example of input parameter file to run the energy minimization
+- "minim.mdp"     - example of input parameter file to run the energy minimization
 
-"nvt.mdp"       - example of input parameter file to run the temperature equilibration (NVT) at 300 K
+- "nvt.mdp"       - example of input parameter file to run the temperature equilibration (NVT) at 300 K
 
-"md.mdp"        - example of input parameter file to run the main MD trajectory at 300 K
+- "md.mdp"        - example of input parameter file to run the main MD trajectory at 300 K
 
 
 
