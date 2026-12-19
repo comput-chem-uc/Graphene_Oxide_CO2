@@ -1,4 +1,4 @@
-# "Molecular dynamics insights into CO$_{2}$ adsorption on graphene oxide flakes"
+# "Molecular dynamics insights into CO<sub>2</sub> adsorption on graphene oxide flakes"
 
 J. R. C. Santos, P. E. Abreu, and J. M. C. Marques
 
