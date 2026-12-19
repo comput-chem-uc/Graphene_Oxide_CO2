@@ -1,4 +1,4 @@
-# "Highlighting the Adsorption of Triazine Herbicides onto Amino Acid-Functionalized Chitosan by Molecular Dynamics Simulations"
+# "Molecular dynamics insights into CO$_{2}$ adsorption on graphene oxide flakes"
 
 J. R. C. Santos, P. E. Abreu, and J. M. C. Marques
 
