@@ -11,6 +11,17 @@ J. R. C. Santos, P. E. Abreu, and J. M. C. Marques
 
 We include the topology, the molecular dynamics parameters and the coordinates files to run MD Simulations for each system.
 
+### DIRECTORY STRUCTURE
+
+- `GRP/` – Pristine graphene.
+- `GO_topol/` – Graphene oxide (GO).
+- `GO-noEP/` – GO without epoxy groups.
+- `GO-noOH/` – GO without hydroxyl groups.
+- `GO-noOHnoEP/` – GO without hydroxyl and epoxy groups.
+- `CO2_topol/` – CO₂ molecular model.
+- `N2_topol/` – N₂ molecular model.
+- `md_files/` – MD simulation parameter files.
+
 
 Files in the "mdp_files" directory:
 
