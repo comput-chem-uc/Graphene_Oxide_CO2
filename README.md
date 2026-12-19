@@ -12,7 +12,7 @@ J. R. C. Santos, P. E. Abreu, and J. M. C. Marques
 We include the topology, the molecular dynamics parameters and the coordinates files to run MD Simulations for each system.
 
 
-Files in the "triazines-chitosan_GROMACS-files" directory for each system:
+Files in the "mdp_files" directory:
 
 "minim.mdp"     - example of input parameter file to run the energy minimization
 
@@ -20,12 +20,16 @@ Files in the "triazines-chitosan_GROMACS-files" directory for each system:
 
 "md.mdp"        - example of input parameter file to run the main MD trajectory at 300 K
 
-"CTS*.itp"      - topology file for the chitosan models including the forcefield parameters
 
-"cts*_atoms.itp"- atomtypes file used in the simulation for the chitosan models
 
-"cts*_atoms.atp"- atomtypes file used in the simulation for the chitosan models
+Files in the remaining directories:
 
+"*.itp" – Molecular topology and force field parameter files.
+"atomtypes.itp" – Atom type definitions and nonbonded parameters.
+"*.atp" – Atom type and atomic mass definitions.
+"*.gro" – Molecular coordinates in GROMACS format.
+"*.xyz" – Molecular coordinates in XYZ format.
+"*.data" – Molecular structure files in LAMMPS data format.
 <br>
 
 
